@@ -1,0 +1,15 @@
+# Publish only the reviewed source, documentation and generated-fixture tests.
+*
+!/.gitignore
+!/README.md
+!/README.zh-CN.md
+!/LICENSE
+!/requirements.txt
+!/unpack_sgs.py
+!/docs/
+!/docs/crypto-analysis.md
+!/tests/
+!/tests/__init__.py
+!/tests/make_samples.py
+!/tests/test_crypto.py
+!/tests/test_unpack.py
